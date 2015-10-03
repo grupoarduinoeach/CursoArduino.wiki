@@ -2,7 +2,7 @@ Welcome to the CursoArduino wiki!
 
 ![LED-Physical_Simbol_Wiring](https://github.com/grupoarduinoeach/CursoArduino/blob/c355dbb51999e6dad6b5c4f9d22aa90993db4cbc/LED-1.png)
 
-Um LED (Light Emitting Diode) é um diodo: um componente que deixa passar corrente somente num sentido. Além disso quando passa corrente ele emite luz.
+Um LED (Light Emitting Diode) é um diodo: um componente que deixa passar corrente somente num sentido. Ele tem polaridade (lado certo para ligar). Emitir luz é uma espécie de "brinde". O lado positivo tem o terminal mais longo e nos LEDs redondos, a aba tem um chanfro no lado negativo. Ligando invertido com tensão de 5V ou menos não queima nem o LED nem a pilha/fonte/placa. Acima dessa tensão talvez queime.
 
 A corrente nominal de um LED, em geral, é 20mA. A máxima corrente é da ordem de 0,2A (ou 200mA). É possível ver alguma luz com algo em torno de 1mA.
 
