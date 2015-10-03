@@ -27,7 +27,6 @@ Resistores de 5 faixas são fabricados com maior precisão e geralmente usados e
 A correspondência entre cor e número é:
 
 |  4 faixas  |  Faixas A e B  |    Faixa C  |       Faixa D |
-|  5 faixas  |      A, B e C  |    Faixa D  |       Faixa E |
 |------------|----------------|-------------|---------------|
 |dourado     |      x         |      (2)    |           5%  |
 |prateado    |      x         |      (1)    |          10%  |
