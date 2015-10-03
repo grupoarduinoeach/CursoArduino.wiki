@@ -26,20 +26,21 @@ Resistores de 5 faixas são fabricados com maior precisão e geralmente usados e
 
 A correspondência entre cor e número é:
 
-|            |  Faixas A e B  |    Faixa C  |       Faixa D |
+|  4 faixas  |  Faixas A e B  |    Faixa C  |       Faixa D |
+|  5 faixas  |      A, B e C  |    Faixa D  |       Faixa E |
 |------------|----------------|-------------|---------------|
 |dourado     |      -         |      -2     |           5%  |
-prateado          -              -1               10%
-preto             0               0                -
-marrom            1               1                1%
-vermelho          2               2                2%
-laranja           3               3                -
-amarelo           4               4                -
-verde             5               5                -
-azul              6               6                -
-roxo              7               7                -
-cinza             8               8                -
-branco            9               9                -
+|prateado    |      -         |      -1     |          10%  |
+|preto       |      0         |       0     |           -   |
+|marrom      |      1         |       1     |           1%  |
+|vermelho    |      2         |       2     |           2%  |
+|laranja     |      3         |       3     |           -   |
+|amarelo     |      4         |       4     |           -   |
+|verde       |      5         |       5     |           -   |
+|azul        |      6         |       6     |           -   |
+|roxo        |      7         |       7     |           -   |
+|cinza       |      8         |       8     |           -   |
+|branco      |      9         |       9     |           -   |
 
 Desta forma um resistor de 10kohm com tolerância de 5% tem as cores marrom, preto, laranja, dourado. Um resistor de 0,47ohm tem as cores amarelo, roxo, dourado. Um de 2200ohm com tolerância 10% tem as cores vermelho, vermelho, vermelho, prateado.
 
