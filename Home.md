@@ -25,6 +25,7 @@ Resistores tem 4 ou 5 faixas pintadas em seu corpo. Em resistores de 4 faixas um
 Resistores de 5 faixas são fabricados com maior precisão e geralmente usados em instrumentos de medição. A última faixa fica mais distante das outras 4 e geralmente é marrom ou vermelha. Chamando as faixas A,B,C,D,E, o valor é dado como ABC*10^D com tolerância E.
 
 A correspondência entre cor e número é:
+<
               Faixas A e B      Faixa C         Faixa D
 dourado           -              -2                5%
 prateado          -              -1               10%
@@ -38,7 +39,7 @@ azul              6               6                -
 roxo              7               7                -
 cinza             8               8                -
 branco            9               9                -
-
+>
 Desta forma um resistor de 10kohm com tolerância de 5% tem as cores marrom, preto, laranja, dourado. Um resistor de 0,47ohm tem as cores amarelo, roxo, dourado. Um de 2200ohm com tolerância 10% tem as cores vermelho, vermelho, vermelho, prateado.
 
 
