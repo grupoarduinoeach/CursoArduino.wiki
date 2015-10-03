@@ -22,8 +22,6 @@ Quando estamos prototipando, geralmente temos uma caixa com componentes e nem se
 Como ler o valor de resistores.
 Resistores tem 4 ou 5 faixas pintadas em seu corpo. Em resistores de 4 faixas uma das pontas é dourada ou prateada. Esta é a última faixa. Chamando as faixas de A,B,C,D onde D é a última, o valor de um resistor é dado por AB*10^C com tolerância D.
 
-Resistores de 5 faixas são fabricados com maior precisão e geralmente usados em instrumentos de medição. A última faixa fica mais distante das outras 4 e geralmente é marrom ou vermelha. Chamando as faixas A,B,C,D,E, o valor é dado como ABC*10^D com tolerância E.
-
 A correspondência entre cor e número é:
 
 |  4 faixas  |  Faixas A e B  |    Faixa C  |       Faixa D |
@@ -43,4 +41,5 @@ A correspondência entre cor e número é:
 
 Desta forma um resistor de 10kohm com tolerância de 5% tem as cores marrom, preto, laranja, dourado. Um resistor de 0,47ohm tem as cores amarelo, roxo, dourado. Um de 2200ohm com tolerância 10% tem as cores vermelho, vermelho, vermelho, prateado.
 
+Resistores de 5 faixas são fabricados com maior precisão e geralmente usados em instrumentos de medição. A última faixa fica mais distante das outras 4 e geralmente é marrom ou vermelha. Chamando as faixas A,B,C,D,E, o valor é dado como ABC*10^D com tolerância E. Nestes, faixas ABC são lidas da mesma forma que as faixas AB nos de 4 cores, D como C e E como D. 
 
