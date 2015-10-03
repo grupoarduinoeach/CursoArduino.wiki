@@ -28,8 +28,8 @@ A correspondência entre cor e número é:
 
 |  4 faixas  |  Faixas A e B  |    Faixa C  |       Faixa D |
 |------------|----------------|-------------|---------------|
-|dourado     |      x         |      (2)    |           5%  |
-|prateado    |      x         |      (1)    |          10%  |
+|dourado     |      x         |      -2     |           5%  |
+|prateado    |      x         |      -1     |          10%  |
 |preto       |      0         |       0     |           x   |
 |marrom      |      1         |       1     |           1%  |
 |vermelho    |      2         |       2     |           2%  |
