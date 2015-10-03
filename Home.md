@@ -38,6 +38,7 @@ A correspondência entre cor e número é:
 |roxo        |      7         |       7     |           x   |
 |cinza       |      8         |       8     |           x   |
 |branco      |      9         |       9     |           x   |
+* tabelas no wiki do GIT não aceitam cabeçalhos com duas linhas...
 
 Desta forma um resistor de 10kohm com tolerância de 5% tem as cores marrom, preto, laranja, dourado. Um resistor de 0,47ohm tem as cores amarelo, roxo, dourado. Um de 2200ohm com tolerância 10% tem as cores vermelho, vermelho, vermelho, prateado.
 
