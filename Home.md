@@ -17,7 +17,7 @@ Em geral não se liga um LED diretamente a uma fonte ou pilha pois a tensão for
 
 Para calcular o valor do resistor use a fórmula da figura. Por exemplo, a saída digital do arduino UNO fornece 5V, o LED que queremos acender é branco e a corrente é 20mA, então 0,020=(5-3,4)/R consequentemente R=80ohm. O valor comercial (a 5 ou 10% de tolerância) é 82ohm.
 
-Quando estamos prototipando, geralmente temos uma caixa com componentes e nem sempre o componente de valor certo. Sabendo que o LED acende a, digamos, 1mA e aceita no máximo 20mA (sendo conservador), podemos calcular uma faixa de valores de resistores que podemos usar. Ela vai de 0,020=(5-3,4)/R a 0,002=(5-3,4)/R, o que resulta em 80 a 1600ohm, o que nos leva à "regra prática": "Se vc quer exclusivamente acender um LED num pino do Arduino UNO, ligue em série com o LED um resistor de 100ohm a 1kohm."
+Quando estamos prototipando, geralmente temos uma caixa com componentes e nem sempre o componente de valor certo. Sabendo que o LED acende a, digamos, 1mA e aceita no máximo 20mA (sendo conservador), podemos calcular uma faixa de valores de resistores que podemos usar. Ela vai de 0,020=(5-3,4)/R a 0,001=(5-3,4)/R, o que resulta em 80 a 1600ohm, o que nos leva à "regra prática": "Se vc quer exclusivamente acender um LED num pino do Arduino UNO, ligue em série com o LED um resistor de 100ohm a 1kohm."
 
 Como ler o valor de resistores.
 Resistores tem 4 ou 5 faixas pintadas em seu corpo. Em resistores de 4 faixas uma das pontas é dourada ou prateada. Esta é a última faixa. Chamando as faixas de A,B,C,D onde D é a última, o valor de um resistor é dado por AB*10^C com tolerância D.
